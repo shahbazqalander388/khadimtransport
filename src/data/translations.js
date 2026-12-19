@@ -47,7 +47,7 @@ export const translations = {
         subtitle: 'Weddings, Exhibitions, Corporate Gatherings & Banquets',
         description:
           'Rapid, punctual delivery and pickup of chairs, tables, stage equipment, decor, and catering gear anywhere in the UAE.',
-        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693582/WhatsApp_Image_2026-12-19_at_8.13.39_PM_qyi9j4.jpg',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797696519/Khatim_Movers__Move_Smart_Live_Better_rsbszi.png',
       },
       {
         badge: 'All 7 Emirates + Al Ain',
@@ -55,7 +55,7 @@ export const translations = {
         subtitle: 'Door-to-Door Inter-Emirate Relocation Made Simple',
         description:
           'Whether moving across the street or from Dubai to Abu Dhabi, Fujairah, or Ras Al Khaimah, our GPS-ready closed trucks deliver on schedule.',
-        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.39_PM_1_vsejur.jpg',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797696516/Khatim_Movers_UAE_Moving_Services_1_oj6yys.png',
       },
       {
         badge: 'Open Weekends & Public Holidays',
@@ -63,7 +63,7 @@ export const translations = {
         subtitle: 'Same-Day Emergency & Night Moves Available',
         description:
           'Get a transparent, fixed-price moving quote in minutes. Call or WhatsApp 0567276279 any time, day or night.',
-        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.39_PM_2_ax6euw.jpg',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797696514/Khatim_Movers__Move_with_Confidence_teof0c.png',
       },
     ],
     heroFloatingBadges: {
@@ -460,6 +460,9 @@ export const translations = {
         g3: 'Premium Villa Relocation',
         g4: 'Packing & Unpacking Experts',
         g6: 'House & Flat Shifting Across UAE',
+        g7: 'Move Smart, Live Better',
+        g8: 'UAE Moving Services',
+        g9: 'Move with Confidence',
       },
       items: {
         g3: {
@@ -479,6 +482,24 @@ export const translations = {
           title: 'House & Flat Shifting',
           description:
             'Complete apartment and house moving—from studios to 4-bedroom flats—featuring on-time delivery, trained loaders, and quality packing materials.',
+        },
+        g7: {
+          category: 'Smart Moving',
+          title: 'Move Smart, Live Better',
+          description:
+            'Planned, stress-free relocation services designed around your schedule—combining fast coordination, careful packing, and dependable delivery.',
+        },
+        g8: {
+          category: 'All 7 Emirates',
+          title: 'UAE Moving Services',
+          description:
+            'Full-service residential, villa, and commercial moving across Dubai, Abu Dhabi, Sharjah, Ajman, UAQ, RAK, Fujairah, and Al Ain.',
+        },
+        g9: {
+          category: 'Trusted Care',
+          title: 'Move with Confidence',
+          description:
+            'Uniformed movers, clean covered trucks, and transparent fixed pricing so you can relocate your home or office with complete peace of mind.',
         },
       },
     },
@@ -631,7 +652,7 @@ export const translations = {
         subtitle: 'الأعراس، المعارض، الفعاليات والشركات',
         description:
           'توصيل واستلام سريع ودقيق للكراسي والطاولات ومعدات المسرح والديكور ومستلزمات الضيافة في أي مكان داخل الإمارات.',
-        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693582/WhatsApp_Image_2026-12-19_at_8.13.39_PM_qyi9j4.jpg',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797696519/Khatim_Movers__Move_Smart_Live_Better_rsbszi.png',
       },
       {
         badge: 'جميع الإمارات السبع + العين',
@@ -639,7 +660,7 @@ export const translations = {
         subtitle: 'نقل من الباب إلى الباب بكل سهولة وأمان',
         description:
           'سواء كنت تنتقل داخل نفس المنطقة أو بين دبي وأبوظبي والفجيرة ورأس الخيمة، شاحناتنا المغلقة تصل في الموعد المحدد.',
-        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.39_PM_1_vsejur.jpg',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797696516/Khatim_Movers_UAE_Moving_Services_1_oj6yys.png',
       },
       {
         badge: 'متاح في العطلات ونهاية الأسبوع',
@@ -647,7 +668,7 @@ export const translations = {
         subtitle: 'نقل في نفس اليوم ونقل ليلي عند الطلب',
         description:
           'احصل على عرض سعر ثابت وواضح خلال دقائق. اتصل أو راسلنا عبر واتساب 0567276279 في أي وقت ليلاً أو نهاراً.',
-        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.39_PM_2_ax6euw.jpg',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797696514/Khatim_Movers__Move_with_Confidence_teof0c.png',
       },
     ],
     heroFloatingBadges: {
@@ -1035,6 +1056,9 @@ export const translations = {
         g3: 'نقل الفلل الفاخرة',
         g4: 'خبراء التغليف وفك التغليف',
         g6: 'نقل المنازل والشقق في جميع الإمارات',
+        g7: 'انتقل بذكاء، عِش أفضل',
+        g8: 'خدمات نقل الأثاث في الإمارات',
+        g9: 'انتقل بكل ثقة',
       },
       items: {
         g3: {
@@ -1054,6 +1078,24 @@ export const translations = {
           title: 'نقل المنازل والشقق',
           description:
             'خدمة نقل شاملة للمنازل والشقق من الاستوديو وحتى 4 غرف نوم مع التزام بالمواعيد وعمالة مدربة ومواد تغليف عالية الجودة.',
+        },
+        g7: {
+          category: 'نقل ذكي',
+          title: 'انتقل بذكاء، عِش أفضل',
+          description:
+            'خدمات نقل منظمة وخالية من التوتر مصممة وفق جدولك الزمني مع تنسيق سريع وتغليف دقيق وتسليم موثوق.',
+        },
+        g8: {
+          category: 'جميع الإمارات السبع',
+          title: 'خدمات نقل الأثاث في الإمارات',
+          description:
+            'حلول نقل متكاملة للمنازل والفلل والمكاتب في دبي وأبوظبي والشارقة وعجمان وأم القيوين ورأس الخيمة والفجيرة والعين.',
+        },
+        g9: {
+          category: 'رعاية موثوقة',
+          title: 'انتقل بكل ثقة',
+          description:
+            'فريق بزي موحد وشاحنات مغلقة نظيفة وأسعار ثابتة وواضحة لنقل منزلك أو مكتبك براحة بال تامة.',
         },
       },
     },

@@ -182,5 +182,20 @@ export const siteConfig = {
       image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.39_PM_1_vsejur.jpg',
       category: 'residential',
     },
+    {
+      id: 'g7',
+      image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797696519/Khatim_Movers__Move_Smart_Live_Better_rsbszi.png',
+      category: 'moving',
+    },
+    {
+      id: 'g8',
+      image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797696516/Khatim_Movers_UAE_Moving_Services_1_oj6yys.png',
+      category: 'uae',
+    },
+    {
+      id: 'g9',
+      image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797696514/Khatim_Movers__Move_with_Confidence_teof0c.png',
+      category: 'confidence',
+    },
   ],
 };
