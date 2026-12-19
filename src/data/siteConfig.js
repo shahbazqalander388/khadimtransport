@@ -52,10 +52,10 @@ export const siteConfig = {
   images: {
     heroHome: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693582/WhatsApp_Image_2026-12-19_at_8.13.39_PM_qyi9j4.jpg',
     packing: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.39_PM_2_ax6euw.jpg',
-    carpentry: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.40_PM_mg9wgq.jpg',
-    events: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693576/WhatsApp_Image_2026-12-19_at_8.13.38_PM_ym6avh.jpg',
+    carpentry: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.39_PM_1_vsejur.jpg',
+    events: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693582/WhatsApp_Image_2026-12-19_at_8.13.39_PM_qyi9j4.jpg',
     truck: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.39_PM_1_vsejur.jpg',
-    office: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.37_PM_quaxi8.jpg',
+    office: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.39_PM_2_ax6euw.jpg',
   },
   services: [
     {
@@ -168,16 +168,6 @@ export const siteConfig = {
   ],
   galleryItems: [
     {
-      id: 'g1',
-      image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.37_PM_quaxi8.jpg',
-      category: 'storage',
-    },
-    {
-      id: 'g2',
-      image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693576/WhatsApp_Image_2026-12-19_at_8.13.38_PM_ym6avh.jpg',
-      category: 'services',
-    },
-    {
       id: 'g3',
       image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693582/WhatsApp_Image_2026-12-19_at_8.13.39_PM_qyi9j4.jpg',
       category: 'villa',
@@ -186,11 +176,6 @@ export const siteConfig = {
       id: 'g4',
       image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.39_PM_2_ax6euw.jpg',
       category: 'packing',
-    },
-    {
-      id: 'g5',
-      image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.40_PM_mg9wgq.jpg',
-      category: 'fleet',
     },
     {
       id: 'g6',

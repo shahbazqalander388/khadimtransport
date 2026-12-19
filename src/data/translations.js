@@ -39,7 +39,7 @@ export const translations = {
         subtitle: 'Wardrobes, Beds, Curtains & Office Workstations',
         description:
           'In-house carpenters safely dismantle, transport, and accurately re-assemble every piece of furniture using professional tools and labeled hardware.',
-        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.40_PM_mg9wgq.jpg',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.39_PM_1_vsejur.jpg',
       },
       {
         badge: 'On-Time Event Logistics',
@@ -47,7 +47,7 @@ export const translations = {
         subtitle: 'Weddings, Exhibitions, Corporate Gatherings & Banquets',
         description:
           'Rapid, punctual delivery and pickup of chairs, tables, stage equipment, decor, and catering gear anywhere in the UAE.',
-        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693576/WhatsApp_Image_2026-12-19_at_8.13.38_PM_ym6avh.jpg',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693582/WhatsApp_Image_2026-12-19_at_8.13.39_PM_qyi9j4.jpg',
       },
       {
         badge: 'All 7 Emirates + Al Ain',
@@ -63,7 +63,7 @@ export const translations = {
         subtitle: 'Same-Day Emergency & Night Moves Available',
         description:
           'Get a transparent, fixed-price moving quote in minutes. Call or WhatsApp 0567276279 any time, day or night.',
-        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.37_PM_quaxi8.jpg',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.39_PM_2_ax6euw.jpg',
       },
     ],
     heroFloatingBadges: {
@@ -457,26 +457,11 @@ export const translations = {
       next: 'Next image',
       requestQuote: 'Book This Service',
       captions: {
-        g1: 'Warehouse & Storage Moving',
-        g2: 'All UAE Movers & Packers',
         g3: 'Premium Villa Relocation',
         g4: 'Packing & Unpacking Experts',
-        g5: 'Full-Service Fleet & Free Quotation',
         g6: 'House & Flat Shifting Across UAE',
       },
       items: {
-        g1: {
-          category: 'Storage & Warehouse',
-          title: 'Warehouse & Storage Moving',
-          description:
-            'Safe loading, unloading, and transport of cartons, stock, and household goods with covered trucks and trolley-assisted handling across all Emirates.',
-        },
-        g2: {
-          category: 'All UAE Services',
-          title: 'Complete Movers & Packers Services',
-          description:
-            'End-to-end furniture moving, house shifting, office relocation, and professional packing with ramped loading for smooth, damage-free transit anywhere in the UAE.',
-        },
         g3: {
           category: 'Villa Relocation',
           title: 'Dedicated Villa Movers',
@@ -488,12 +473,6 @@ export const translations = {
           title: 'Packing & Unpacking Services',
           description:
             'Multi-layer protection using sturdy moving boxes, bubble wrap, and stretch film for every item—ensuring fragile goods and furniture arrive spotless.',
-        },
-        g5: {
-          category: 'Fleet & Quotes',
-          title: 'Covered Truck Fleet & Free Quotes',
-          description:
-            'Weather-proof enclosed trucks ready for furniture re-fixing, house shifting, office moves, and short- or long-term storage with transparent free quotations.',
         },
         g6: {
           category: 'Home & Apartment',
@@ -644,7 +623,7 @@ export const translations = {
         subtitle: 'الخزائن، الأسرّة، الستائر ومكاتب العمل',
         description:
           'يتولى نجارونا فك ونقل وإعادة تركيب جميع قطع الأثاث بدقة وأمان باستخدام أدوات احترافية مع حفظ كافة المسامير والإكسسوارات.',
-        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.40_PM_mg9wgq.jpg',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.39_PM_1_vsejur.jpg',
       },
       {
         badge: 'لوجستيات مناسبات في الوقت المحدد',
@@ -652,7 +631,7 @@ export const translations = {
         subtitle: 'الأعراس، المعارض، الفعاليات والشركات',
         description:
           'توصيل واستلام سريع ودقيق للكراسي والطاولات ومعدات المسرح والديكور ومستلزمات الضيافة في أي مكان داخل الإمارات.',
-        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693576/WhatsApp_Image_2026-12-19_at_8.13.38_PM_ym6avh.jpg',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693582/WhatsApp_Image_2026-12-19_at_8.13.39_PM_qyi9j4.jpg',
       },
       {
         badge: 'جميع الإمارات السبع + العين',
@@ -668,7 +647,7 @@ export const translations = {
         subtitle: 'نقل في نفس اليوم ونقل ليلي عند الطلب',
         description:
           'احصل على عرض سعر ثابت وواضح خلال دقائق. اتصل أو راسلنا عبر واتساب 0567276279 في أي وقت ليلاً أو نهاراً.',
-        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.37_PM_quaxi8.jpg',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.39_PM_2_ax6euw.jpg',
       },
     ],
     heroFloatingBadges: {
@@ -1053,26 +1032,11 @@ export const translations = {
       next: 'الصورة التالية',
       requestQuote: 'احجز هذه الخدمة',
       captions: {
-        g1: 'نقل المستودعات والتخزين',
-        g2: 'خدمات نقل وتغليف شاملة في الإمارات',
         g3: 'نقل الفلل الفاخرة',
         g4: 'خبراء التغليف وفك التغليف',
-        g5: 'أسطول شاحنات مغلقة وعروض أسعار مجانية',
         g6: 'نقل المنازل والشقق في جميع الإمارات',
       },
       items: {
-        g1: {
-          category: 'التخزين والمستودعات',
-          title: 'نقل المستودعات والتخزين',
-          description:
-            'تحميل وتنزيل ونقل آمن للكرتون والبضائع والأثاث المنزلي باستخدام شاحنات مغلقة وعربات نقل متخصصة في جميع الإمارات.',
-        },
-        g2: {
-          category: 'جميع خدمات الإمارات',
-          title: 'خدمات نقل وتغليف متكاملة',
-          description:
-            'نقل أثاث ومنازل ومكاتب وتغليف احترافي متكامل مع منصات تحميل مائلة لضمان نقل سلس وخالٍ من الأضرار في أي مكان بالإمارات.',
-        },
         g3: {
           category: 'نقل الفلل',
           title: 'خدمة متخصصة لنقل الفلل',
@@ -1084,12 +1048,6 @@ export const translations = {
           title: 'خدمات التغليف وفك التغليف',
           description:
             'حماية متعددة الطبقات باستخدام صناديق متينة وبابل راب وستريتش فيلم لكل قطعة لضمان وصول المقتنيات الحساسة بأمان تام.',
-        },
-        g5: {
-          category: 'الأسطول والعروض',
-          title: 'أسطول شاحنات مغلقة وعروض أسعار مجانية',
-          description:
-            'شاحنات مغلقة مقاومة للعوامل الجوية لنقل وتركيب الأثاث والمنازل والمكاتب والتخزين قصير أو طويل الأمد مع معاينة وتسعير مجاني.',
         },
         g6: {
           category: 'المنازل والشقق',
