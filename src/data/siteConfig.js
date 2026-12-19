@@ -12,6 +12,8 @@ export const siteConfig = {
     ar: 'ننقل المنازل والمكاتب والفلل – في جميع أنحاء الإمارات!',
   },
   siteUrl: 'https://khatimmovers.ae',
+  logoUrl:
+    'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693541/WhatsApp_Image_2026-12-19_at_1.28.51_PM_sjkdbt.jpg',
   phoneDisplay: '0567276279',
   phoneIntl: '+971567276279',
   telLink: 'tel:+971567276279',
@@ -165,11 +167,35 @@ export const siteConfig = {
     },
   ],
   galleryItems: [
-    { id: 'g1', image: 'https://images.unsplash.com/photo-1600518464441-9154a4dea21b?auto=format&fit=crop&w=1200&q=80', category: 'residential' },
-    { id: 'g2', image: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1200&q=80', category: 'packing' },
-    { id: 'g3', image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80', category: 'carpentry' },
-    { id: 'g4', image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1200&q=80', category: 'events' },
-    { id: 'g5', image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80', category: 'fleet' },
-    { id: 'g6', image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80', category: 'office' },
+    {
+      id: 'g1',
+      image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.37_PM_quaxi8.jpg',
+      category: 'storage',
+    },
+    {
+      id: 'g2',
+      image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693576/WhatsApp_Image_2026-12-19_at_8.13.38_PM_ym6avh.jpg',
+      category: 'services',
+    },
+    {
+      id: 'g3',
+      image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693582/WhatsApp_Image_2026-12-19_at_8.13.39_PM_qyi9j4.jpg',
+      category: 'villa',
+    },
+    {
+      id: 'g4',
+      image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.39_PM_2_ax6euw.jpg',
+      category: 'packing',
+    },
+    {
+      id: 'g5',
+      image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.40_PM_mg9wgq.jpg',
+      category: 'fleet',
+    },
+    {
+      id: 'g6',
+      image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.39_PM_1_vsejur.jpg',
+      category: 'residential',
+    },
   ],
 };

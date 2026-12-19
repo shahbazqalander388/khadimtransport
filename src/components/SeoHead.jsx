@@ -62,6 +62,8 @@ export default function SeoHead({ title, description, faqs }) {
       name: 'Khatim Movers',
       alternateName: ['خاتم موفرز', 'شركة خاتم لنقل الأثاث'],
       url: siteConfig.siteUrl,
+      logo: siteConfig.logoUrl,
+      image: siteConfig.logoUrl,
       telephone: siteConfig.phoneIntl,
       email: siteConfig.email,
       priceRange: '$$',

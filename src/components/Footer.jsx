@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Phone, Mail, Clock, MapPin, Truck, MessageCircle } from 'lucide-react';
+import { Phone, Mail, Clock, MapPin, MessageCircle } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { siteConfig } from '../data/siteConfig';
 
@@ -12,10 +12,12 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand Summary */}
           <div>
-            <Link to="/" className="inline-flex items-center gap-2.5">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500 text-navy-950">
-                <Truck className="h-5 w-5" />
-              </span>
+            <Link to="/" className="inline-flex items-center gap-3 group">
+              <img
+                src={siteConfig.logoUrl}
+                alt={brandName}
+                className="h-14 w-auto max-w-[170px] rounded-xl bg-white object-contain p-1 shadow-md transition group-hover:scale-[1.02]"
+              />
               <span className="text-xl font-extrabold text-white">{brandName}</span>
             </Link>
             <p className="mt-4 text-sm leading-relaxed text-slate-400">{t.footer.summary}</p>

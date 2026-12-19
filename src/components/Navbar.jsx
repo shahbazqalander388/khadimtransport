@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Phone, MessageCircle, ChevronDown, Menu, X, Truck } from 'lucide-react';
+import { Phone, MessageCircle, ChevronDown, Menu, X } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { siteConfig } from '../data/siteConfig';
 
@@ -59,10 +59,12 @@ export default function Navbar() {
       <div className="container-page flex h-[72px] items-center justify-between gap-4">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2.5 shrink-0 group">
-          <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-navy-900 text-amber-400 shadow-sm transition group-hover:bg-navy-800">
-            <Truck className="h-5 w-5" />
-          </span>
-          <div className="flex flex-col leading-tight">
+          <img
+            src={siteConfig.logoUrl}
+            alt={brandName}
+            className="h-11 sm:h-12 w-auto max-w-[140px] sm:max-w-[160px] rounded-xl border border-slate-200/90 bg-white object-contain p-0.5 shadow-sm transition group-hover:shadow-md"
+          />
+          <div className="hidden sm:flex flex-col leading-tight">
             <span className="text-lg font-extrabold tracking-tight text-navy-900">
               {brandName}
             </span>

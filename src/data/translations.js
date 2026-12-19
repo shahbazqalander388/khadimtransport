@@ -449,15 +449,58 @@ export const translations = {
     gallery: {
       badge: 'Work Gallery',
       title: 'See Our Team in Action',
-      subtitle: 'Click any photo to view full size. Every move is carried out with neat packing and clean covered trucks.',
+      subtitle:
+        'Explore our relocation services across the UAE. Click any photo to view full size with complete service details.',
       close: 'Close',
+      viewFull: 'View full image',
+      prev: 'Previous image',
+      next: 'Next image',
+      requestQuote: 'Book This Service',
       captions: {
-        g1: 'Apartment & Villa Furniture Shifting in Dubai',
-        g2: 'Multi-Layer Packing & Box Labeling',
-        g3: 'Skilled Furniture Dismantling & Refixing',
-        g4: 'Parties, Weddings & Events Logistics Setup',
-        g5: 'Clean Weather-Proof Covered Moving Truck',
-        g6: 'Corporate Office Relocation & Workstation Setup',
+        g1: 'Warehouse & Storage Moving',
+        g2: 'All UAE Movers & Packers',
+        g3: 'Premium Villa Relocation',
+        g4: 'Packing & Unpacking Experts',
+        g5: 'Full-Service Fleet & Free Quotation',
+        g6: 'House & Flat Shifting Across UAE',
+      },
+      items: {
+        g1: {
+          category: 'Storage & Warehouse',
+          title: 'Warehouse & Storage Moving',
+          description:
+            'Safe loading, unloading, and transport of cartons, stock, and household goods with covered trucks and trolley-assisted handling across all Emirates.',
+        },
+        g2: {
+          category: 'All UAE Services',
+          title: 'Complete Movers & Packers Services',
+          description:
+            'End-to-end furniture moving, house shifting, office relocation, and professional packing with ramped loading for smooth, damage-free transit anywhere in the UAE.',
+        },
+        g3: {
+          category: 'Villa Relocation',
+          title: 'Dedicated Villa Movers',
+          description:
+            'Large-scale villa relocation handled by our uniformed crew using bigger covered trucks, stretch-wrapped furniture protection, and careful multi-room coordination.',
+        },
+        g4: {
+          category: 'Packing Experts',
+          title: 'Packing & Unpacking Services',
+          description:
+            'Multi-layer protection using sturdy moving boxes, bubble wrap, and stretch film for every item—ensuring fragile goods and furniture arrive spotless.',
+        },
+        g5: {
+          category: 'Fleet & Quotes',
+          title: 'Covered Truck Fleet & Free Quotes',
+          description:
+            'Weather-proof enclosed trucks ready for furniture re-fixing, house shifting, office moves, and short- or long-term storage with transparent free quotations.',
+        },
+        g6: {
+          category: 'Home & Apartment',
+          title: 'House & Flat Shifting',
+          description:
+            'Complete apartment and house moving—from studios to 4-bedroom flats—featuring on-time delivery, trained loaders, and quality packing materials.',
+        },
       },
     },
     faq: {
@@ -1002,15 +1045,58 @@ export const translations = {
     gallery: {
       badge: 'معرض أعمالنا',
       title: 'شاهد فريقنا أثناء العمل',
-      subtitle: 'اضغط على أي صورة لتكبيرها. ننفذ كل عملية نقل بتغليف مرتب وشاحنات مغلقة نظيفة.',
+      subtitle:
+        'استعرض خدمات نقل الأثاث لدينا في جميع أنحاء الإمارات. اضغط على أي صورة لعرضها بالحجم الكامل مع التفاصيل.',
       close: 'إغلاق',
+      viewFull: 'عرض بالحجم الكامل',
+      prev: 'الصورة السابقة',
+      next: 'الصورة التالية',
+      requestQuote: 'احجز هذه الخدمة',
       captions: {
-        g1: 'نقل أثاث الشقق والفلل في دبي',
-        g2: 'تغليف متعدد الطبقات وترقيم الصناديق',
-        g3: 'فك وتركيب الأثاث بواسطة نجارين مهرة',
-        g4: 'تجهيز ونقل الحفلات والأعراس والمناسبات',
-        g5: 'شاحنة نقل مغلقة ونظيفة مقاومة للغبار',
-        g6: 'نقل المكاتب والشركات وترتيب محطات العمل',
+        g1: 'نقل المستودعات والتخزين',
+        g2: 'خدمات نقل وتغليف شاملة في الإمارات',
+        g3: 'نقل الفلل الفاخرة',
+        g4: 'خبراء التغليف وفك التغليف',
+        g5: 'أسطول شاحنات مغلقة وعروض أسعار مجانية',
+        g6: 'نقل المنازل والشقق في جميع الإمارات',
+      },
+      items: {
+        g1: {
+          category: 'التخزين والمستودعات',
+          title: 'نقل المستودعات والتخزين',
+          description:
+            'تحميل وتنزيل ونقل آمن للكرتون والبضائع والأثاث المنزلي باستخدام شاحنات مغلقة وعربات نقل متخصصة في جميع الإمارات.',
+        },
+        g2: {
+          category: 'جميع خدمات الإمارات',
+          title: 'خدمات نقل وتغليف متكاملة',
+          description:
+            'نقل أثاث ومنازل ومكاتب وتغليف احترافي متكامل مع منصات تحميل مائلة لضمان نقل سلس وخالٍ من الأضرار في أي مكان بالإمارات.',
+        },
+        g3: {
+          category: 'نقل الفلل',
+          title: 'خدمة متخصصة لنقل الفلل',
+          description:
+            'نقل الفلل الكبيرة عبر فريقنا المحترف بزي موحد وشاحنات مغلقة واسعة وحماية كاملة للأثاث الفاخر بالتغليف المشدود.',
+        },
+        g4: {
+          category: 'خبراء التغليف',
+          title: 'خدمات التغليف وفك التغليف',
+          description:
+            'حماية متعددة الطبقات باستخدام صناديق متينة وبابل راب وستريتش فيلم لكل قطعة لضمان وصول المقتنيات الحساسة بأمان تام.',
+        },
+        g5: {
+          category: 'الأسطول والعروض',
+          title: 'أسطول شاحنات مغلقة وعروض أسعار مجانية',
+          description:
+            'شاحنات مغلقة مقاومة للعوامل الجوية لنقل وتركيب الأثاث والمنازل والمكاتب والتخزين قصير أو طويل الأمد مع معاينة وتسعير مجاني.',
+        },
+        g6: {
+          category: 'المنازل والشقق',
+          title: 'نقل المنازل والشقق',
+          description:
+            'خدمة نقل شاملة للمنازل والشقق من الاستوديو وحتى 4 غرف نوم مع التزام بالمواعيد وعمالة مدربة ومواد تغليف عالية الجودة.',
+        },
       },
     },
     faq: {
