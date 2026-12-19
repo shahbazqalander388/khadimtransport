@@ -50,12 +50,12 @@ export const siteConfig = {
     ar: '© 2026 خاتم موفرز. جميع الحقوق محفوظة.',
   },
   images: {
-    heroHome: 'https://images.unsplash.com/photo-1600518464441-9154a4dea21b?auto=format&fit=crop&w=1400&q=80',
-    packing: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1400&q=80',
-    carpentry: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1400&q=80',
-    events: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1400&q=80',
-    truck: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1400&q=80',
-    office: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=80',
+    heroHome: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693582/WhatsApp_Image_2026-12-19_at_8.13.39_PM_qyi9j4.jpg',
+    packing: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.39_PM_2_ax6euw.jpg',
+    carpentry: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.40_PM_mg9wgq.jpg',
+    events: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693576/WhatsApp_Image_2026-12-19_at_8.13.38_PM_ym6avh.jpg',
+    truck: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.39_PM_1_vsejur.jpg',
+    office: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.37_PM_quaxi8.jpg',
   },
   services: [
     {

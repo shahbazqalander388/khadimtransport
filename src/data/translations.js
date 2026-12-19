@@ -23,7 +23,7 @@ export const translations = {
         subtitle: 'We move Homes, Offices & Villas – All over UAE!',
         description:
           'Stress-free, damage-free relocation across Dubai, Abu Dhabi, Sharjah, Ajman, UAQ, RAK, Fujairah & Al Ain with uniformed crews and covered trucks.',
-        image: 'https://images.unsplash.com/photo-1600518464441-9154a4dea21b?auto=format&fit=crop&w=1600&q=80',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693582/WhatsApp_Image_2026-12-19_at_8.13.39_PM_qyi9j4.jpg',
       },
       {
         badge: 'Multi-Layer Protection',
@@ -31,7 +31,7 @@ export const translations = {
         subtitle: 'Bubble Wrap, Corrugated Boxes & Careful Labeling',
         description:
           'Our trained packers use heavy-duty cartons, stretch film, blankets, and foam padding to protect glassware, electronics, and luxury furniture.',
-        image: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1600&q=80',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.39_PM_2_ax6euw.jpg',
       },
       {
         badge: 'Skilled Carpenters Included',
@@ -39,7 +39,7 @@ export const translations = {
         subtitle: 'Wardrobes, Beds, Curtains & Office Workstations',
         description:
           'In-house carpenters safely dismantle, transport, and accurately re-assemble every piece of furniture using professional tools and labeled hardware.',
-        image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.40_PM_mg9wgq.jpg',
       },
       {
         badge: 'On-Time Event Logistics',
@@ -47,7 +47,7 @@ export const translations = {
         subtitle: 'Weddings, Exhibitions, Corporate Gatherings & Banquets',
         description:
           'Rapid, punctual delivery and pickup of chairs, tables, stage equipment, decor, and catering gear anywhere in the UAE.',
-        image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1600&q=80',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693576/WhatsApp_Image_2026-12-19_at_8.13.38_PM_ym6avh.jpg',
       },
       {
         badge: 'All 7 Emirates + Al Ain',
@@ -55,7 +55,7 @@ export const translations = {
         subtitle: 'Door-to-Door Inter-Emirate Relocation Made Simple',
         description:
           'Whether moving across the street or from Dubai to Abu Dhabi, Fujairah, or Ras Al Khaimah, our GPS-ready closed trucks deliver on schedule.',
-        image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.39_PM_1_vsejur.jpg',
       },
       {
         badge: 'Open Weekends & Public Holidays',
@@ -63,7 +63,7 @@ export const translations = {
         subtitle: 'Same-Day Emergency & Night Moves Available',
         description:
           'Get a transparent, fixed-price moving quote in minutes. Call or WhatsApp 0567276279 any time, day or night.',
-        image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.37_PM_quaxi8.jpg',
       },
     ],
     heroFloatingBadges: {
@@ -628,7 +628,7 @@ export const translations = {
         subtitle: 'ننقل المنازل والمكاتب والفلل – في جميع أنحاء الإمارات!',
         description:
           'خدمة نقل أثاث آمنة وسريعة بدون متاعب في دبي وأبوظبي والشارقة وعجمان وأم القيوين ورأس الخيمة والفجيرة والعين مع طاقم محترف وشاحنات مغلقة.',
-        image: 'https://images.unsplash.com/photo-1600518464441-9154a4dea21b?auto=format&fit=crop&w=1600&q=80',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693582/WhatsApp_Image_2026-12-19_at_8.13.39_PM_qyi9j4.jpg',
       },
       {
         badge: 'حماية متعددة الطبقات',
@@ -636,7 +636,7 @@ export const translations = {
         subtitle: 'بابل راب، كراتين قوية وترقيم دقيق',
         description:
           'يستخدم فريقنا كراتين مزدوجة السماكة، غلاف فقاعي، أشرطة استرتش وبطانيات واقية لحماية الزجاج والأجهزة والأثاث الفاخر.',
-        image: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=1600&q=80',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.39_PM_2_ax6euw.jpg',
       },
       {
         badge: 'نجارون مهرة ضمن الفريق',
@@ -644,7 +644,7 @@ export const translations = {
         subtitle: 'الخزائن، الأسرّة، الستائر ومكاتب العمل',
         description:
           'يتولى نجارونا فك ونقل وإعادة تركيب جميع قطع الأثاث بدقة وأمان باستخدام أدوات احترافية مع حفظ كافة المسامير والإكسسوارات.',
-        image: 'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.40_PM_mg9wgq.jpg',
       },
       {
         badge: 'لوجستيات مناسبات في الوقت المحدد',
@@ -652,7 +652,7 @@ export const translations = {
         subtitle: 'الأعراس، المعارض، الفعاليات والشركات',
         description:
           'توصيل واستلام سريع ودقيق للكراسي والطاولات ومعدات المسرح والديكور ومستلزمات الضيافة في أي مكان داخل الإمارات.',
-        image: 'https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1600&q=80',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693576/WhatsApp_Image_2026-12-19_at_8.13.38_PM_ym6avh.jpg',
       },
       {
         badge: 'جميع الإمارات السبع + العين',
@@ -660,7 +660,7 @@ export const translations = {
         subtitle: 'نقل من الباب إلى الباب بكل سهولة وأمان',
         description:
           'سواء كنت تنتقل داخل نفس المنطقة أو بين دبي وأبوظبي والفجيرة ورأس الخيمة، شاحناتنا المغلقة تصل في الموعد المحدد.',
-        image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693534/WhatsApp_Image_2026-12-19_at_8.13.39_PM_1_vsejur.jpg',
       },
       {
         badge: 'متاح في العطلات ونهاية الأسبوع',
@@ -668,7 +668,7 @@ export const translations = {
         subtitle: 'نقل في نفس اليوم ونقل ليلي عند الطلب',
         description:
           'احصل على عرض سعر ثابت وواضح خلال دقائق. اتصل أو راسلنا عبر واتساب 0567276279 في أي وقت ليلاً أو نهاراً.',
-        image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80',
+        image: 'https://res.cloudinary.com/dai2g47e4/image/upload/v1797693568/WhatsApp_Image_2026-12-19_at_8.13.37_PM_quaxi8.jpg',
       },
     ],
     heroFloatingBadges: {
